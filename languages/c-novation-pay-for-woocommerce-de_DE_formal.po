@@ -1,0 +1,842 @@
+# German (Germany, formal)
+# Copyright (C) c-novation pay
+# This file is distributed under the same license as the plugin (GPL-2.0-or-later).
+msgid ""
+msgstr ""
+"Project-Id-Version: c-novation pay for WooCommerce 2.1.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-26 20:00+0100\n"
+"PO-Revision-Date: 2026-11-24 12:00+0100\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: de_DE_formal\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: c-novation-pay-for-woocommerce\n"
+
+#. translators: 1: required WooCommerce version, 2: installed version
+#: cnp-woocommerce.php:70 includes/Install.php:24
+#, php-format
+msgid "c-novation pay needs WooCommerce %1$s or newer (installed: %2$s). Please update WooCommerce first."
+msgstr "c-novation pay braucht WooCommerce %1$s oder neuer (installiert: %2$s). Bitte zuerst WooCommerce aktualisieren."
+
+#. translators: %s: expected amount
+#: includes/Bestellstand.php:69
+#, php-format
+msgid "c-novation pay: The portal reports no payment for this order (expected %s)."
+msgstr "c-novation pay: Das Portal meldet für diese Bestellung keine Zahlung (erwartet %s)."
+
+#. translators: 1: expected amount, 2: received amount
+#: includes/Bestellstand.php:110
+#, php-format
+msgid "c-novation pay: The payment does not match the order (expected %1$s, received %2$s). The order stays unpaid. Please check."
+msgstr "c-novation pay: Die Zahlung passt nicht zur Bestellung (erwartet %1$s, erhalten %2$s). Die Bestellung bleibt unbezahlt. Bitte prüfen."
+
+#: includes/Bestellstand.php:114
+msgid "c-novation pay: This was a test payment while the shop is in live mode. The order stays unpaid."
+msgstr "c-novation pay: Das war eine Testzahlung, der Shop ist im Livebetrieb. Die Bestellung bleibt unbezahlt."
+
+#: includes/Blocks.php:36 includes/Gateway.php:27 includes/Gateway.php:31
+#: includes/Settings.php:28 includes/Settings.php:111
+msgid "c-novation pay"
+msgstr "c-novation pay"
+
+#: includes/Blocks.php:37 includes/Gateway.php:32
+msgid "You pay securely on the c-novation pay payment page."
+msgstr "Sie bezahlen sicher auf der Bezahlseite von c-novation pay."
+
+#: includes/Cart.php:84
+msgid "Purchase type"
+msgstr "Kaufart"
+
+#: includes/Cart.php:85
+msgid "One-time purchase"
+msgstr "Einmalkauf"
+
+#. translators: %s: Planname
+#: includes/Cart.php:86
+#, php-format
+msgid "Subscription: %s"
+msgstr "Abo: %s"
+
+#. translators: %s: discount, e.g. "10 %"
+#: includes/Cart.php:88
+#, php-format
+msgid "(%s subscription discount)"
+msgstr "(%s Abo-Rabatt)"
+
+#: includes/Cart.php:90 includes/Cart.php:113
+msgid "Payment interval"
+msgstr "Zahlungsintervall"
+
+#: includes/Cart.php:109 includes/Cart.php:391 includes/Kontoansicht.php:95
+msgid "Rental"
+msgstr "Miete"
+
+#. translators: %s: Planname
+#: includes/Cart.php:111
+#, php-format
+msgid "Rental: %s"
+msgstr "Miete: %s"
+
+#: includes/Cart.php:112
+msgid "This item is rented, not sold. It is delivered once, then you pay for each period until you end the rental."
+msgstr "Dieser Artikel wird gemietet, nicht gekauft. Er wird einmal geliefert, danach zahlen Sie für jeden Zeitraum, bis Sie die Miete beenden."
+
+#: includes/Cart.php:371
+msgid "This item is already in your cart as a subscription. Please complete this order first and buy the item on its own afterwards. If you would rather buy it on its own, first remove the subscription from your cart."
+msgstr "Dieser Artikel liegt bereits als Abo im Warenkorb. Bitte schließen Sie zuerst diese Bestellung ab und kaufen Sie ihn danach einzeln. Möchten Sie ihn stattdessen einzeln kaufen, entfernen Sie zuerst das Abo aus dem Warenkorb."
+
+#: includes/Cart.php:373
+msgid "This item is already in your cart as a one-time purchase. Please complete this order first and order the item as a subscription afterwards. If you would rather have it as a subscription, first remove the one-time purchase from your cart."
+msgstr "Dieser Artikel liegt bereits als Einmalkauf im Warenkorb. Bitte schließen Sie zuerst diese Bestellung ab und bestellen Sie ihn danach als Abo. Möchten Sie ihn stattdessen als Abo, entfernen Sie zuerst den Einmalkauf aus dem Warenkorb."
+
+#: includes/Cart.php:375
+msgid "Only one subscription or rental is possible per order. Please complete the order with the subscription or rental in your cart first and order the other one afterwards."
+msgstr "Pro Bestellung ist nur ein Abo oder eine Miete möglich. Bitte schließen Sie zuerst die Bestellung mit dem Abo oder der Miete im Warenkorb ab und bestellen Sie das andere danach."
+
+#: includes/Cart.php:377
+msgid "The rental is not available right now. Please try again later."
+msgstr "Die Miete ist gerade nicht verfügbar. Bitte versuchen Sie es später erneut."
+
+#: includes/Cart.php:379
+msgid "The subscription is not available right now. Please try again later or buy the item on its own."
+msgstr "Das Abo ist gerade nicht verfügbar. Bitte versuchen Sie es später erneut oder kaufen Sie den Artikel einzeln."
+
+#: includes/Cart.php:391
+msgid "Subscription"
+msgstr "Abo"
+
+#: includes/Cart.php:398
+msgid "Subscription discount"
+msgstr "Abo-Rabatt"
+
+#: includes/Cart.php:423
+msgid "no subscription"
+msgstr "kein Abo"
+
+#. translators: %s: Planname
+#: includes/Cart.php:426
+#, php-format
+msgid "%s (rental)"
+msgstr "%s (Miete)"
+
+#: includes/Cart.php:431
+msgid "(not active in the portal)"
+msgstr "(im Portal nicht aktiv)"
+
+#: includes/Cart.php:437
+msgid "Subscription plan (c-novation pay)"
+msgstr "Abo-Plan (c-novation pay)"
+
+#: includes/Cart.php:441
+msgid "Plan from the portal that is offered for this item."
+msgstr "Plan aus dem Portal, der für diesen Artikel angeboten wird."
+
+#: includes/Datenschutz.php:35
+msgid "A cancellation declaration made via the cancellation page is kept in the shop until it has reached c-novation pay, at most 30 days, as proof of the cancellation under § 312k BGB (Art. 17(3)(e) GDPR); a deletion request does not remove it before then. After delivery the shop no longer stores the e-mail address, order number or reason."
+msgstr "Eine über die Kündigungsseite abgegebene Kündigungserklärung bleibt im Shop gespeichert, bis sie c-novation pay erreicht hat, höchstens 30 Tage, als Nachweis der Kündigung nach § 312k BGB (Art. 17 Abs. 3 Buchst. e DSGVO); eine Löschanfrage entfernt sie vorher nicht. Nach der Zustellung speichert der Shop weder E-Mail-Adresse noch Bestellnummer noch Grund."
+
+#: includes/Datenschutz.php:35
+msgid "When a customer uses the cancellation page, the shop sends the IP address of the visitor to c-novation pay together with the declaration; the portal stores it only as a hash to limit abuse."
+msgstr "Nutzt ein Kunde die Kündigungsseite, sendet der Shop die IP-Adresse des Besuchers mit der Erklärung an c-novation pay; das Portal speichert sie nur als Hash, um Missbrauch zu begrenzen."
+
+#: includes/Datenschutz.php:44 includes/Datenschutz.php:56
+#: includes/Datenschutz.php:80
+msgid "Cancellation declarations"
+msgstr "Kündigungserklärungen"
+
+#: includes/Datenschutz.php:67 includes/Kuendigungsansicht.php:32
+#: includes/Kuendigungsansicht.php:97
+msgid "Type of cancellation"
+msgstr "Art der Kündigung"
+
+#: includes/Datenschutz.php:68 includes/Kuendigungsansicht.php:37
+msgid "Email address"
+msgstr "E-Mail-Adresse"
+
+#: includes/Datenschutz.php:69 includes/Kuendigungsansicht.php:36
+#: includes/Kuendigungsansicht.php:111
+msgid "Order number"
+msgstr "Bestellnummer"
+
+#: includes/Datenschutz.php:70
+msgid "Received at"
+msgstr "Eingegangen am"
+
+#: includes/Datenschutz.php:73 includes/Kuendigungsansicht.php:34
+msgid "Reason"
+msgstr "Grund"
+
+#: includes/Datenschutz.php:76 includes/Kuendigungsansicht.php:38
+msgid "Requested date"
+msgstr "Gewünschter Zeitpunkt"
+
+#: includes/Folgebestellung.php:183 includes/Gateway.php:206
+msgid "Shipping"
+msgstr "Versand"
+
+#: includes/Folgebestellung.php:193
+msgid "VAT"
+msgstr "MwSt."
+
+#: includes/Gateway.php:28
+msgid "Subscriptions and payments through c-novation pay. Settings under WooCommerce → c-novation pay."
+msgstr "Abos und Zahlungen über c-novation pay. Einstellungen unter WooCommerce → c-novation pay."
+
+#: includes/Gateway.php:85
+msgid "Only one subscription is possible per order. Please order the subscriptions one after the other."
+msgstr "Pro Bestellung ist nur ein Abo möglich. Bitte bestellen Sie die Abos nacheinander."
+
+#: includes/Gateway.php:125
+msgid "This payment method is currently not available in the shop. Please choose another payment method."
+msgstr "Diese Zahlungsart ist im Shop gerade nicht verfügbar. Bitte wählen Sie eine andere Zahlungsart."
+
+#. translators: %s: order number
+#: includes/Gateway.php:216
+#, php-format
+msgid "Order %s"
+msgstr "Bestellung %s"
+
+#: includes/Gateway.php:298
+msgid "The payment was cancelled on the payment page. Your order has not been paid yet; you can try again or choose another payment method."
+msgstr "Die Zahlung wurde auf der Bezahlseite abgebrochen. Ihre Bestellung ist noch nicht bezahlt; Sie können es erneut versuchen oder eine andere Zahlungsart wählen."
+
+#: includes/Gateway.php:337
+msgid "We have not received confirmation of your payment yet. As soon as it arrives, the order is updated automatically."
+msgstr "Wir haben Ihre Zahlung noch nicht bestätigt bekommen. Sobald sie eintrifft, wird die Bestellung automatisch aktualisiert."
+
+#: includes/Gateway.php:345 includes/Mollie.php:102
+msgid "Your payment is still being checked. We will get in touch if something is missing."
+msgstr "Ihre Zahlung wird noch geprüft. Wir melden uns, falls etwas fehlt."
+
+#. translators: %s: payment session ID
+#: includes/Gateway.php:350
+#, php-format
+msgid "c-novation pay: Payment confirmed (session %s)."
+msgstr "c-novation pay: Zahlung bestätigt (Sitzung %s)."
+
+#: includes/Kontoansicht.php:36
+msgid "Too many requests in a short time. Please wait a moment and try again."
+msgstr "Zu viele Anfragen in kurzer Zeit. Bitte warten Sie einen Moment und versuchen Sie es erneut."
+
+#: includes/Kontoansicht.php:38
+msgid "Your subscriptions could not be loaded right now. Please try again later."
+msgstr "Ihre Abos konnten gerade nicht geladen werden. Bitte versuchen Sie es später erneut."
+
+#: includes/Kontoansicht.php:40
+msgid "This subscription was not found in your account."
+msgstr "Dieses Abo wurde in Ihrem Konto nicht gefunden."
+
+#: includes/Kontoansicht.php:42
+msgid "This is not possible for this subscription right now."
+msgstr "Das ist für dieses Abo gerade nicht möglich."
+
+#: includes/Kontoansicht.php:44
+msgid "This is not possible for this rental right now."
+msgstr "Das ist für diese Miete gerade nicht möglich."
+
+#: includes/Kontoansicht.php:46
+msgid "Your request could not be verified because the form had expired. Please try again."
+msgstr "Ihre Anfrage konnte nicht bestätigt werden, weil das Formular abgelaufen war. Bitte versuchen Sie es erneut."
+
+#: includes/Kontoansicht.php:48
+msgid "We could not reach the subscription service right now. Nothing was changed. Please try again later."
+msgstr "Wir konnten den Abo-Dienst gerade nicht erreichen. Es wurde nichts geändert. Bitte versuchen Sie es später erneut."
+
+#: includes/Kontoansicht.php:50
+msgid "We could not confirm the result right now. Please check the status of your subscription below before you try again."
+msgstr "Wir konnten das Ergebnis gerade nicht bestätigen. Bitte prüfen Sie unten den Zustand Ihres Abos, bevor Sie es erneut versuchen."
+
+#: includes/Kontoansicht.php:52
+msgid "Something went wrong. Please try again later."
+msgstr "Etwas ist schiefgelaufen. Bitte versuchen Sie es später erneut."
+
+#: includes/Kontoansicht.php:61
+msgid "You do not have any subscriptions or rentals yet."
+msgstr "Sie haben noch keine Abos oder Mieten."
+
+#: includes/Kontoansicht.php:65
+msgid "Here you can see your subscriptions and rentals. You can pause, resume or cancel a subscription."
+msgstr "Hier sehen Sie Ihre Abos und Mieten. Ein Abo können Sie pausieren, fortsetzen oder kündigen."
+
+#: includes/Kontoansicht.php:65
+msgid "Here you can see your subscriptions and rentals. You can pause, resume or cancel a subscription. You can end a rental and send the item back."
+msgstr "Hier sehen Sie Ihre Abos und Mieten. Ein Abo können Sie pausieren, fortsetzen oder kündigen. Eine Miete können Sie beenden und den Artikel zurücksenden."
+
+#: includes/Kontoansicht.php:70
+msgid "Only the 50 most recent are shown here."
+msgstr "Hier werden nur die 50 neuesten angezeigt."
+
+#: includes/Kontoansicht.php:80 includes/Kuendigungsseite.php:69
+#: includes/Kuendigungsseite.php:267 includes/Kuendigungsseite.php:274
+#: includes/Kuendigungsseite.php:305
+msgid "Cancel contracts here"
+msgstr "Verträge hier kündigen"
+
+#: includes/Kontoansicht.php:80
+msgid "You can also cancel without logging in:"
+msgstr "Sie können auch ohne Anmeldung kündigen:"
+
+#. translators: %d: subscription number
+#: includes/Kontoansicht.php:90 includes/Kontoansicht.php:184
+#, php-format
+msgid "Subscription no. %d"
+msgstr "Abo Nr. %d"
+
+#: includes/Kontoansicht.php:98
+msgid "Amount per payment"
+msgstr "Betrag je Zahlung"
+
+#: includes/Kontoansicht.php:102
+msgid "Status"
+msgstr "Zustand"
+
+#: includes/Kontoansicht.php:104
+msgid "Paid until"
+msgstr "Bezahlt bis"
+
+#: includes/Kontoansicht.php:107
+msgid "Next payment"
+msgstr "Nächste Zahlung"
+
+#: includes/Kontoansicht.php:110
+msgid "Next delivery"
+msgstr "Nächste Lieferung"
+
+#: includes/Kontoansicht.php:118
+msgid "A payment is still open. Please check your payment method with the shop."
+msgstr "Eine Zahlung ist noch offen. Bitte prüfen Sie Ihre Zahlungsart beim Shop."
+
+#: includes/Kontoansicht.php:123
+msgid "Pause"
+msgstr "Pausieren"
+
+#: includes/Kontoansicht.php:126
+msgid "Resume"
+msgstr "Fortsetzen"
+
+#: includes/Kontoansicht.php:129
+msgid "Cancel"
+msgstr "Kündigen"
+
+#: includes/Kontoansicht.php:129
+msgid "End rental and return the item"
+msgstr "Miete beenden und Artikel zurücksenden"
+
+#: includes/Kontoansicht.php:145
+msgid "Return"
+msgstr "Rückgabe"
+
+#: includes/Kontoansicht.php:147
+msgid "The item has arrived at the shop."
+msgstr "Der Artikel ist beim Shop angekommen."
+
+#. translators: %s: date
+#: includes/Kontoansicht.php:152
+#, php-format
+msgid "Please send the item back by %s."
+msgstr "Bitte senden Sie den Artikel bis %s zurück."
+
+#: includes/Kontoansicht.php:154 includes/Kontoansicht.php:226
+msgid "You will receive the return address from the shop."
+msgstr "Die Rücksendeanschrift erhalten Sie vom Shop."
+
+#. translators: %s: date
+#: includes/Kontoansicht.php:157
+#, php-format
+msgid "Please send the item back by %s to:"
+msgstr "Bitte senden Sie den Artikel bis %s zurück an:"
+
+#: includes/Kontoansicht.php:158
+msgid "Please send the item back to:"
+msgstr "Bitte senden Sie den Artikel zurück an:"
+
+#: includes/Kontoansicht.php:191
+msgid "Do you really want to cancel this subscription?"
+msgstr "Möchten Sie dieses Abo wirklich kündigen?"
+
+#: includes/Kontoansicht.php:192
+msgid "The cancellation takes effect at the end of the current term. The subscription stays paused until then."
+msgstr "Die Kündigung gilt zum Ende der aktuellen Laufzeit. Bis dahin bleibt das Abo pausiert."
+
+#: includes/Kontoansicht.php:192
+msgid "The cancellation takes effect at the end of the current term. You can still use the subscription until then. You cannot undo this."
+msgstr "Die Kündigung gilt zum Ende der aktuellen Laufzeit. Bis dahin können Sie das Abo weiter nutzen. Das lässt sich nicht rückgängig machen."
+
+#: includes/Kontoansicht.php:197 includes/Kuendigungsansicht.php:122
+msgid "Cancel now"
+msgstr "jetzt kündigen"
+
+#: includes/Kontoansicht.php:198
+msgid "Keep subscription"
+msgstr "Abo behalten"
+
+#: includes/Kontoansicht.php:211
+msgid "Do you want to end this rental and send the item back?"
+msgstr "Möchten Sie diese Miete beenden und den Artikel zurücksenden?"
+
+#. translators: %s: date
+#: includes/Kontoansicht.php:214
+#, php-format
+msgid "The rental is paid until %s and ends afterwards, without any further payment."
+msgstr "Die Miete ist bezahlt bis %s und endet danach, ohne weitere Zahlung."
+
+#: includes/Kontoansicht.php:215
+msgid "The rental ends at the end of the current billing period, without any further payment."
+msgstr "Die Miete endet zum Ende der laufenden Abrechnungsperiode, ohne weitere Zahlung."
+
+#: includes/Kontoansicht.php:219
+msgid "Please send the item back within 1 day after the end of the contract."
+msgstr "Bitte senden Sie den Artikel innerhalb von 1 Tag nach Vertragsende zurück."
+
+#. translators: %d: number of days
+#: includes/Kontoansicht.php:221
+#, php-format
+msgid "Please send the item back within %d days after the end of the contract."
+msgstr "Bitte senden Sie den Artikel innerhalb von %d Tagen nach Vertragsende zurück."
+
+#: includes/Kontoansicht.php:224
+msgid "Return address:"
+msgstr "Rücksendeanschrift:"
+
+#: includes/Kontoansicht.php:228
+msgid "Ending the rental cannot be undone."
+msgstr "Das Beenden lässt sich nicht zurücknehmen."
+
+#: includes/Kontoansicht.php:233
+msgid "End rental now"
+msgstr "Miete jetzt beenden"
+
+#: includes/Kontoansicht.php:234
+msgid "Go back"
+msgstr "Abbrechen"
+
+#: includes/Kontoansicht.php:252
+msgid "Ended"
+msgstr "Beendet"
+
+#. translators: %s: date
+#: includes/Kontoansicht.php:255
+#, php-format
+msgid "Ends on %s"
+msgstr "Endet am %s"
+
+#: includes/Kontoansicht.php:259
+msgid "Cancelled"
+msgstr "Gekündigt"
+
+#: includes/Kontoansicht.php:260
+msgid "Completed"
+msgstr "Abgeschlossen"
+
+#: includes/Kontoansicht.php:261
+msgid "Expired"
+msgstr "Abgelaufen"
+
+#. translators: %s: date
+#: includes/Kontoansicht.php:266
+#, php-format
+msgid "Cancelled as of %s"
+msgstr "Gekündigt zum %s"
+
+#. translators: %s: date
+#: includes/Kontoansicht.php:269
+#, php-format
+msgid "Paused until %s"
+msgstr "Pausiert bis %s"
+
+#: includes/Kontoansicht.php:273
+msgid "Active"
+msgstr "Aktiv"
+
+#: includes/Kontoansicht.php:275
+msgid "Paused"
+msgstr "Pausiert"
+
+#: includes/Kontoansicht.php:277
+msgid "Waiting for the first payment"
+msgstr "Wartet auf die erste Zahlung"
+
+#: includes/Kontoansicht.php:279
+msgid "Payment open"
+msgstr "Zahlung offen"
+
+#: includes/Kontoansicht.php:281
+msgid "Status unknown"
+msgstr "Zustand unbekannt"
+
+#: includes/Kontoansicht.php:290
+msgid "You can still pause this subscription twice in 12 months."
+msgstr "Sie können dieses Abo noch zweimal in 12 Monaten pausieren."
+
+#: includes/Kontoansicht.php:292
+msgid "You can still pause this subscription once in 12 months."
+msgstr "Sie können dieses Abo noch einmal in 12 Monaten pausieren."
+
+#: includes/Kontoansicht.php:294
+msgid "A pause lasts one month (28 days if you pay every two weeks or more often). During this time we do not deliver and do not charge. Afterwards your subscription continues automatically."
+msgstr "Eine Pause dauert einen Monat (28 Tage, wenn Sie alle zwei Wochen oder öfter bezahlen). In dieser Zeit liefern wir nicht und buchen nicht ab. Danach läuft Ihr Abo von selbst weiter."
+
+#: includes/Kuendigungsansicht.php:30 includes/Kuendigungsseite.php:263
+msgid "Your cancellation has been received"
+msgstr "Ihre Kündigung ist eingegangen"
+
+#: includes/Kuendigungsansicht.php:32 includes/Kuendigungsansicht.php:100
+msgid "Extraordinary cancellation"
+msgstr "Außerordentliche Kündigung"
+
+#: includes/Kuendigungsansicht.php:32 includes/Kuendigungsansicht.php:99
+msgid "Ordinary cancellation"
+msgstr "Ordentliche Kündigung"
+
+#: includes/Kuendigungsansicht.php:38
+msgid "at the earliest possible date"
+msgstr "zum frühestmöglichen Zeitpunkt"
+
+#. translators: 1: date, 2: time, 3: time zone
+#: includes/Kuendigungsansicht.php:40
+#, php-format
+msgid "Received on %1$s at %2$s (%3$s)"
+msgstr "Eingegangen am %1$s um %2$s Uhr (%3$s)"
+
+#: includes/Kuendigungsansicht.php:41
+msgid "You submitted this cancellation with the button “cancel now”."
+msgstr "Sie haben diese Kündigung über die Schaltfläche „jetzt kündigen“ abgegeben."
+
+#: includes/Kuendigungsansicht.php:42
+msgid "We tell you when your contract ends in the confirmation email, as soon as we have matched your cancellation to your contract."
+msgstr "Den Zeitpunkt, zu dem Ihr Vertrag endet, nennen wir Ihnen in der Bestätigung per E-Mail, sobald wir Ihre Kündigung Ihrem Vertrag zugeordnet haben."
+
+#: includes/Kuendigungsansicht.php:43
+msgid "We will send a confirmation to the email address above shortly. Check your spam folder if necessary."
+msgstr "Eine Bestätigung senden wir Ihnen in Kürze an die oben genannte E-Mail-Adresse. Schauen Sie bei Bedarf in den Spam-Ordner."
+
+#: includes/Kuendigungsansicht.php:44
+msgid "Please save or print this page as proof."
+msgstr "Bitte speichern oder drucken Sie diese Seite als Nachweis."
+
+#: includes/Kuendigungsansicht.php:45
+msgid "Print / save as PDF"
+msgstr "Drucken / als PDF speichern"
+
+#: includes/Kuendigungsansicht.php:46
+msgid "Back to the home page"
+msgstr "Zurück zur Startseite"
+
+#: includes/Kuendigungsansicht.php:66
+msgid "Here you can cancel your subscription without logging in. Your declaration reaches us immediately."
+msgstr "Hier können Sie Ihr Abo ohne Anmeldung kündigen. Ihre Erklärung geht sofort bei uns ein."
+
+#: includes/Kuendigungsansicht.php:67
+msgid "Fields marked with * are required."
+msgstr "Felder mit * sind Pflichtfelder."
+
+#: includes/Kuendigungsansicht.php:78
+msgid "Please check your details."
+msgstr "Bitte prüfen Sie Ihre Angaben."
+
+#: includes/Kuendigungsansicht.php:93
+msgid "Sending …"
+msgstr "Wird gesendet …"
+
+#: includes/Kuendigungsansicht.php:93
+msgid "Your cancellation is being sent. Please do not close this page and do not submit again."
+msgstr "Ihre Kündigung wird übermittelt. Bitte schließen Sie die Seite nicht und senden Sie nicht erneut ab."
+
+#: includes/Kuendigungsansicht.php:98
+msgid "Ordinary: you end the contract at the next date your contract allows. Extraordinary: only for an important reason, which you then have to state."
+msgstr "Ordentlich: Sie beenden den Vertrag zum nächsten Termin, den Ihr Vertrag erlaubt. Außerordentlich: nur bei einem wichtigen Grund, den Sie dann angeben müssen."
+
+#: includes/Kuendigungsansicht.php:103
+msgid "Reason for the cancellation"
+msgstr "Grund der Kündigung"
+
+#: includes/Kuendigungsansicht.php:105
+msgid "Only required for an extraordinary cancellation."
+msgstr "Nur bei außerordentlicher Kündigung erforderlich."
+
+#: includes/Kuendigungsansicht.php:107
+msgid "Email address of the order"
+msgstr "E-Mail-Adresse der Bestellung"
+
+#: includes/Kuendigungsansicht.php:109
+msgid "We send the confirmation to the email address you enter here."
+msgstr "Die Bestätigung senden wir an die E-Mail-Adresse, die Sie hier eingeben."
+
+#: includes/Kuendigungsansicht.php:113
+msgid "The order number is in your order confirmation email or under “My account” in “Orders”. Please enter the number of your first order, the one in which you started the subscription. If you have several subscriptions, cancel each one separately."
+msgstr "Die Bestellnummer steht in Ihrer Bestellbestätigung per E-Mail oder unter „Mein Konto“ bei „Bestellungen“. Gemeint ist die Nummer Ihrer ersten Bestellung, in der Sie das Abo abgeschlossen haben. Haben Sie mehrere Abos, kündigen Sie jedes einzeln."
+
+#: includes/Kuendigungsansicht.php:115
+msgid "When should the cancellation take effect?"
+msgstr "Zeitpunkt der Kündigung"
+
+#: includes/Kuendigungsansicht.php:116
+msgid "at the earliest possible date (next date according to your contract)"
+msgstr "zum frühestmöglichen Zeitpunkt (nächster Termin laut Ihrem Vertrag)"
+
+#: includes/Kuendigungsansicht.php:117
+msgid "on this date"
+msgstr "zum Datum"
+
+#: includes/Kuendigungsansicht.php:118
+msgid "Desired date"
+msgstr "Wunschdatum"
+
+#: includes/Kuendigungseingaben.php:109
+msgid "Please choose the type of cancellation."
+msgstr "Bitte wählen Sie die Art der Kündigung."
+
+#: includes/Kuendigungseingaben.php:111
+msgid "Please state the reason for the extraordinary cancellation."
+msgstr "Bitte nennen Sie den Grund der außerordentlichen Kündigung."
+
+#: includes/Kuendigungseingaben.php:113
+msgid "The reason may be at most 1000 characters long."
+msgstr "Der Grund darf höchstens 1000 Zeichen lang sein."
+
+#: includes/Kuendigungseingaben.php:115
+msgid "Please enter the email address of your order."
+msgstr "Bitte geben Sie die E-Mail-Adresse Ihrer Bestellung an."
+
+#: includes/Kuendigungseingaben.php:117
+msgid "Please enter a valid email address."
+msgstr "Bitte geben Sie eine gültige E-Mail-Adresse an."
+
+#: includes/Kuendigungseingaben.php:119
+msgid "Please enter the order number."
+msgstr "Bitte geben Sie die Bestellnummer an."
+
+#: includes/Kuendigungseingaben.php:121
+msgid "The order number may be at most 50 characters long."
+msgstr "Die Bestellnummer darf höchstens 50 Zeichen lang sein."
+
+#: includes/Kuendigungseingaben.php:123
+msgid "Please choose when the cancellation should take effect."
+msgstr "Bitte wählen Sie den Zeitpunkt der Kündigung."
+
+#: includes/Kuendigungseingaben.php:125
+msgid "Please enter the date."
+msgstr "Bitte geben Sie das Datum an."
+
+#: includes/Kuendigungseingaben.php:127
+msgid "The date must not be in the past."
+msgstr "Das Datum darf nicht in der Vergangenheit liegen."
+
+#: includes/Kuendigungseingaben.php:129
+msgid "The date may be at most 24 months in the future."
+msgstr "Das Datum darf höchstens 24 Monate in der Zukunft liegen."
+
+#: includes/Kuendigungseingaben.php:131
+msgid "You entered a date. Please choose “on this date” or delete the date."
+msgstr "Sie haben ein Datum eingetragen. Bitte wählen Sie „zum Datum“ oder löschen Sie das Datum."
+
+#: includes/Kuendigungseingaben.php:133
+msgid "Your details could not be processed. Please check them and submit again."
+msgstr "Ihre Angaben konnten nicht verarbeitet werden. Bitte prüfen Sie sie und senden Sie erneut ab."
+
+#: includes/Kuendigungseingaben.php:135
+msgid "There are no contracts in this shop that can be cancelled."
+msgstr "In diesem Shop bestehen keine Verträge, die gekündigt werden können."
+
+#: includes/Kuendigungseingaben.php:137
+msgid "Your cancellation could not be accepted right now. Please try again in a few minutes."
+msgstr "Ihre Kündigung konnte gerade nicht entgegengenommen werden. Bitte versuchen Sie es in wenigen Minuten erneut."
+
+#: includes/Kuendigungseingaben.php:139
+msgid "Please submit the form again."
+msgstr "Bitte senden Sie das Formular erneut ab."
+
+#: includes/Kuendigungseingaben.php:141
+msgid "Too many attempts. Please wait a minute."
+msgstr "Zu viele Versuche. Bitte warten Sie eine Minute."
+
+#: includes/Kuendigungsseite.php:265
+msgid "Error: Cancel contracts here"
+msgstr "Fehler: Verträge hier kündigen"
+
+#: includes/Kundenkonto.php:61 includes/Kundenkonto.php:66
+#: includes/Kundenkonto.php:72
+msgid "Subscriptions and rentals"
+msgstr "Abos und Mieten"
+
+#: includes/Kundenkonto.php:268
+msgid "Your rental ends at the end of the paid term. We will send you a confirmation by email. Please return the item on time afterwards."
+msgstr "Ihre Miete endet am Ende der bezahlten Laufzeit. Eine Bestätigung senden wir Ihnen per E-Mail. Bitte senden Sie den Artikel danach fristgerecht zurück."
+
+#: includes/Kundenkonto.php:271
+msgid "The rental has ended."
+msgstr "Die Miete ist beendet."
+
+#: includes/Kundenkonto.php:273
+msgid "Your cancellation of the rental has been received."
+msgstr "Ihre Kündigung der Miete ist eingegangen."
+
+#: includes/Kundenkonto.php:276
+msgid "Your subscription has been paused."
+msgstr "Ihr Abo wurde pausiert."
+
+#: includes/Kundenkonto.php:279
+msgid "Your subscription has been resumed."
+msgstr "Ihr Abo wurde fortgesetzt."
+
+#: includes/Kundenkonto.php:282
+msgid "Your cancellation has been received. Your subscription ends at the end of the current term. We confirm this by email."
+msgstr "Ihre Kündigung ist eingegangen. Ihr Abo endet zum Ende der aktuellen Laufzeit. Wir bestätigen das per E-Mail."
+
+#: includes/Kundenkonto.php:285
+msgid "Your subscription has been cancelled. We confirm this by email."
+msgstr "Ihr Abo wurde gekündigt. Wir bestätigen das per E-Mail."
+
+#: includes/Kundenkonto.php:287
+msgid "Your cancellation has been received."
+msgstr "Ihre Kündigung ist eingegangen."
+
+#: includes/Mollie.php:106
+msgid "The payment was not completed. You can try again or choose another payment method."
+msgstr "Die Zahlung wurde nicht abgeschlossen. Sie können es erneut versuchen oder eine andere Zahlungsart wählen."
+
+#: includes/Mollie.php:117
+msgid "Your payment is still being confirmed. As soon as it arrives, the order is updated automatically."
+msgstr "Ihre Zahlung wird noch bestätigt. Sobald sie eintrifft, wird die Bestellung automatisch aktualisiert."
+
+#. translators: %s: link "create an account"
+#: includes/Settings.php:65
+#, php-format
+msgid "This plugin connects the shop to the c-novation pay portal (app.c-novation-pay.de). A portal account is required (%s); plans, payments with Stripe or Mollie and contracts are managed there."
+msgstr "Dieses Plugin verbindet den Shop mit dem Portal von c-novation pay (app.c-novation-pay.de). Nötig ist ein Konto im Portal (%s); Pläne, Zahlungen über Stripe oder Mollie und Verträge werden dort verwaltet."
+
+#: includes/Settings.php:66
+msgid "create an account"
+msgstr "Konto anlegen"
+
+#. translators: %s: link "price list"
+#: includes/Settings.php:70
+#, php-format
+msgid "The plugin is free. c-novation pay charges a transaction fee per successful payment and, depending on the package, a monthly fee; see the %s."
+msgstr "Das Plugin ist kostenlos. c-novation pay berechnet eine Transaktionsgebühr je erfolgreicher Zahlung und je nach Paket eine Monatsgebühr, siehe %s."
+
+#: includes/Settings.php:71
+msgid "price list"
+msgstr "Preisliste"
+
+#. translators: 1: link "terms", 2: link "privacy policy"
+#: includes/Settings.php:75
+#, php-format
+msgid "Nothing is sent to the portal before a shop key is entered. Legal: %1$s, %2$s."
+msgstr "Bevor ein Shop-Schlüssel eingetragen ist, geht nichts an das Portal. Rechtliches: %1$s, %2$s."
+
+#: includes/Settings.php:76
+msgid "Terms"
+msgstr "AGB"
+
+#: includes/Settings.php:77
+msgid "Privacy policy"
+msgstr "Datenschutzerklärung"
+
+#: includes/Settings.php:104
+msgid "(saved, enter again to change)"
+msgstr "(gespeichert, zum Ändern neu eintragen)"
+
+#: includes/Settings.php:117
+msgid "Portal address"
+msgstr "Portal-Adresse"
+
+#: includes/Settings.php:121
+msgid "Shop key"
+msgstr "Shop-Schlüssel"
+
+#: includes/Settings.php:125
+msgid "Webhook secret"
+msgstr "Webhook-Geheimnis"
+
+#: includes/Settings.php:129
+msgid "Deleting the plugin"
+msgstr "Beim Löschen des Plugins"
+
+#: includes/Settings.php:133
+msgid "Keep settings and data when the plugin is deleted"
+msgstr "Einstellungen und Daten beim Löschen des Plugins behalten"
+
+#: includes/Settings.php:62
+msgid "(opens in a new tab)"
+msgstr "(öffnet in einem neuen Tab)"
+
+#: includes/Settings.php:135
+msgid "Off: deleting the plugin removes its settings, tables and the cancellation page. Cancellations not yet delivered to the portal are kept in both cases."
+msgstr "Aus: Beim Löschen des Plugins verschwinden Einstellungen, Tabellen und die Kündigungsseite. Kündigungen, die das Portal noch nicht erreicht haben, bleiben in beiden Fällen erhalten."
+
+#: includes/Settings.php:137
+msgid "On: the shop key and the webhook secret stay in the database. Revoke them in the portal if the shop will not be connected again."
+msgstr "An: Shop-Schlüssel und Webhook-Geheimnis bleiben in der Datenbank. Im Portal widerrufen, wenn der Shop nicht wieder verbunden wird."
+
+#: includes/Settings.php:139
+msgid "Save"
+msgstr "Speichern"
+
+#: includes/Settings.php:142
+msgid "Webhook address (reported to the portal when the connection is verified):"
+msgstr "Webhook-Adresse (wird beim Prüfen der Verbindung an das Portal gemeldet):"
+
+#: includes/Settings.php:148
+msgid "Verify connection"
+msgstr "Verbindung prüfen"
+
+#: includes/Settings.php:154
+msgid "Send now"
+msgstr "Jetzt senden"
+
+#: includes/Settings.php:164 includes/Settings.php:190
+msgid "No permission."
+msgstr "Keine Berechtigung."
+
+#. translators: %d: number of cancellations
+#: includes/Settings.php:208
+#, php-format
+msgid "c-novation pay: Cancellations not yet delivered to the portal: %d. The declarations are stored in the shop and are sent again automatically."
+msgstr "c-novation pay: Noch nicht an das Portal übergebene Kündigungen: %d. Die Erklärungen liegen im Shop und werden automatisch erneut gesendet."
+
+#: includes/Settings.php:211
+msgid "c-novation pay: The page “Cancel contracts here” (§ 312k BGB) is missing or not published. Deactivate and reactivate the plugin to create it again."
+msgstr "c-novation pay: Die Seite „Verträge hier kündigen“ (§ 312k BGB) fehlt oder ist nicht veröffentlicht. Das Plugin deaktivieren und wieder aktivieren, um sie neu anzulegen."
+
+#: includes/Settings.php:227
+msgid "c-novation pay: Portal address or shop key is missing. There is no subscription option, the checkout stays unchanged."
+msgstr "c-novation pay: Portal-Adresse oder Shop-Schlüssel fehlt. Es gibt keine Abo-Auswahl, die Kasse bleibt unverändert."
+
+#: includes/Settings.php:230
+msgid "c-novation pay only supports euro. While the shop uses another currency, there is no subscription option."
+msgstr "c-novation pay unterstützt nur Euro. Solange der Shop eine andere Währung nutzt, gibt es keine Abo-Auswahl."
+
+#: includes/Settings.php:236
+msgid "c-novation pay: WooCommerce Subscriptions is active. Products of that plugin are not sold as c-novation pay subscriptions. Assign c-novation pay plans only to simple or variable products."
+msgstr "c-novation pay: WooCommerce Subscriptions ist aktiv. Artikel dieses Plugins werden nicht als Abos über c-novation pay verkauft. Pläne von c-novation pay nur einfachen oder variablen Artikeln zuordnen."
+
+#. translators: %s: shop name in the portal
+#: includes/Settings.php:243
+#, php-format
+msgid "c-novation pay: Connection established (shop in the portal: %s)."
+msgstr "c-novation pay: Verbindung steht (Shop im Portal: %s)."
+
+#: includes/Settings.php:245
+msgid "c-novation pay: The portal rejects the shop key (401). Please enter the key from the portal again."
+msgstr "c-novation pay: Das Portal lehnt den Shop-Schlüssel ab (401). Bitte den Schlüssel aus dem Portal neu eintragen."
+
+#: includes/Settings.php:247
+msgid "c-novation pay: The portal is not reachable or answers with an error. The subscription option stays off until the connection is established."
+msgstr "c-novation pay: Das Portal ist nicht erreichbar oder antwortet mit einem Fehler. Die Abo-Auswahl bleibt aus, bis die Verbindung steht."
+
+#: includes/Sperren.php:69
+msgid "Subscriptions and rentals can only be paid with c-novation pay. Please choose c-novation pay as the payment method."
+msgstr "Abos und Mieten lassen sich nur mit c-novation pay bezahlen. Bitte wählen Sie c-novation pay als Zahlungsart."
+
+#: includes/Sperren.php:73
+msgid "Coupons cannot be used for subscriptions or rentals. Please remove the coupon or the subscription or rental from your cart."
+msgstr "Gutscheine lassen sich nicht auf Abos oder Mieten anwenden. Bitte entfernen Sie den Gutschein oder das Abo bzw. die Miete aus dem Warenkorb."
+
+#: includes/Sperren.php:88
+msgid "This item can only be rented. Please remove it from your cart and add it again."
+msgstr "Dieser Artikel kann nur gemietet werden. Bitte entfernen Sie ihn aus dem Warenkorb und legen Sie ihn erneut hinein."

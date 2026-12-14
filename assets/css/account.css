@@ -1,0 +1,7 @@
+/* Kundenkonto „Abos und Mieten“: nur eigene Klassen, Theme-Stile bleiben unberührt. Schrift mindestens 1rem, Ziele mindestens 44 px, Abstand mindestens 8 px. */
+.cnpay-account-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: stretch; margin: 0.5rem 0 1.5rem; }
+.cnpay-account-actions .cnpay-account-form { margin: 0; }
+.cnpay-account-form { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.cnpay-account .cnpay-account-submit, .cnpay-account .cnpay-account-cancel, .cnpay-account .cnpay-account-keep { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; font-size: 1rem; min-height: 2.75rem; min-width: 2.75rem; padding: 0.5rem 1.25rem; margin: 0; }
+.cnpay-account-data dd { overflow-wrap: anywhere; }
+.cnpay-account-address { font-style: normal; overflow-wrap: anywhere; margin: 0.25rem 0 0; }
